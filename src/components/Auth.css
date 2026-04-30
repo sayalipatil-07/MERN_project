@@ -1,0 +1,93 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* LOGIN BACKGROUND - NAVY BLUE */
+.login-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* SIGNUP BACKGROUND - BLUE */
+.signup-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* CARD (White Professional Card) */
+.card {
+  background: white;
+  padding: 35px;
+  width: 340px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.25);
+  color: #333;
+}
+
+/* TITLE */
+.card h2 {
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+/* INPUT FIELDS */
+input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+/* INPUT FOCUS */
+input:focus {
+  border-color: #2a5298;
+  box-shadow: 0 0 5px rgba(42,82,152,0.3);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #1e3c72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2a5298;
+}
+
+/* MESSAGE TEXT */
+p {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* LINKS */
+a {
+  color: #1e3c72;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
